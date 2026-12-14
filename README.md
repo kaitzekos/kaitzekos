@@ -30,11 +30,9 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/tools.svg"><img src="assets/light/tools.svg" alt="Toolbelt. n8n, Make, Zapier, GoHighLevel, Clay, Claude Code, HubSpot, Next.js, TypeScript, Supabase, Vercel, Monday, Asana, QuickBooks." width="100%"></picture>
 </p>
 
-<details>
-<summary>Programming languages for AI engineering and robotics</summary>
-<br>
+<p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/tools-langs.svg"><img src="assets/light/tools-langs.svg" alt="Programming languages. AI engineering: Python, TypeScript, JavaScript, SQL, R, Julia, Bash, Go. Robotics: C, C++, Python, MATLAB, Rust, Arduino C++, Lua, Java." width="100%"></picture>
-</details>
+</p>
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/timeline.svg"><img src="assets/light/timeline.svg" alt="Timeline. 2016, Coral Triangle Initiative, Project manager and team lead. 2017, FutureMap, Project manager and EA to the CEO. 2019, Gulf Pointe Properties, Head of client success. 2022, BOxD, Chief of Staff to the CEO. 2023, Elected SK Kagawad, Founded Gbalay Subanen the same year. 2024, HatadX, Founder, AI automation consultancy. 2025, Idlewood Capital, Head of Admin and Operations, and AI Developer. 2026, Belgium, Moved from the Philippines. BSEd Mathematics." width="100%"></picture>
